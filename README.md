@@ -38,8 +38,7 @@ Then open http://localhost:8000/.
 ## Changing links
 
 All the site's links (Play, support email, Terms, Privacy, Roblox group,
-Discord invite) live in `assets/js/config.js`. The support email was set on
-2026-11-30 and the Discord invite on 2026-11-23. Each one stays **hidden**
+Discord invite) live in `assets/js/config.js`. Each one stays **hidden**
 on the site until you set it, so a visitor never sees a broken or placeholder
 link. Where a gap would look odd, a fallback shows instead:
 
