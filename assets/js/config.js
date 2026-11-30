@@ -9,7 +9,7 @@ window.MMT = {
 
   links: {
     play: "https://www.roblox.com/games/82055512169089/Meet-Me-There",  // Roblox experience
-    support: "",  // EDIT: support email address only, e.g. help@example.org (becomes a mailto: link)
+    support: "support-meetmethere@lockwood-publishing.com",  // support email (becomes a mailto: link)
     terms: "",    // EDIT: Terms of Service URL
     privacy: "",  // EDIT: Privacy Policy URL
     discord: "https://discord.gg/BKfU8xBUXA",  // Discord invite (also hard-coded in the footer social icons)
