@@ -163,7 +163,7 @@ h2{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:
 .contact h3,.contact .h3{font-family:var(--display);font-weight:700;font-size:1.7rem;letter-spacing:-.02em;margin:0;line-height:1.1}
 .contact p{color:var(--muted);margin:10px 0 0}
 .contact .btn{margin-top:20px}
-.contact .mail{display:inline-block;margin-top:18px;font-weight:700;font-size:1.1rem;color:var(--magenta);text-decoration-thickness:2px;text-underline-offset:4px;word-break:break-all}
+.contact .mail{display:inline-block;margin-top:18px;font-weight:700;font-size:1.1rem;color:var(--magenta);text-decoration-thickness:2px;text-underline-offset:4px;overflow-wrap:anywhere}
 .contact ul{list-style:none;padding:0;margin:22px 0 0;border-top:1.5px solid var(--line)}
 .contact li a{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1.5px solid var(--line);font-weight:600;text-decoration:none}
 .contact li a:hover{color:var(--magenta-ink)}
